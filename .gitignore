@@ -1,0 +1,10 @@
+/out/
+/bin/*.exe
+/bin/*.dll
+/bin/*.so
+/bin/*.dylib
+/models/*.bin
+/models/*.gguf
+/models/*.pt
+Thumbs.db
+.DS_Store
