@@ -205,7 +205,7 @@ function Add-PopplerToPath {
 function Write-Usage {
     @"
 minibrain — wrap local upstream tools. not a product.
-read README.md first if you are an agent.
+if you are an agent: read AGENTS.md first.
 
   minibrain doctor
   minibrain md     <file>

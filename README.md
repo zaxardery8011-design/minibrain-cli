@@ -1,8 +1,9 @@
 # minibrain-cli
 
-給**對方的 AI**讀的資料包。不必裝任何人的主腦系統，不必複製任何人的磁碟路徑。
+六個動詞，接到本機別人的開源工具。不必裝主腦、不附 binary、不代裝、不是產品。
 
-六個動詞包的是別人的開源工具。本包不附 binary、不代裝、不是產品。
+**人：** 把這個 repo 丟給你的 AI，說「讀 `AGENTS.md`，用我聽得懂的方式講，然後我們照做」。  
+**AI：** 先讀 [`AGENTS.md`](./AGENTS.md)，再動手。步驟、禁令、對人怎麼講，都以那份為準。
 
 ```text
 git clone https://github.com/zaxardery8011-design/minibrain-cli.git
@@ -12,33 +13,13 @@ minibrain.cmd doctor
 
 ---
 
-## 你是 AI 的話，照這個順序做
-
-1. 讀完本檔再動手。不要猜作者機器上的路徑。
-2. 在**本資料包目錄**跑：
-   ```text
-   minibrain.cmd doctor
-   ```
-   macOS／Linux 還沒有這層 cmd，先看 doctor 的查找順序自己接。
-3. 對 doctor 印成 `MISSING` 的每一項，用下面「怎麼裝」的官方來源裝到 PATH，或把 exe 放進本包 `bin\`、模型放進 `models\`。
-4. 再跑一次 `minibrain.cmd doctor`，直到你要用的動詞所需工具是 `OK`。
-5. 驗收（要網路、要已 `gh auth login`）：
-   ```text
-   minibrain.cmd check openai/whisper
-   ```
-   沒登入就先 `gh auth login`，或暫時跳過 check。
-6. 有檔再試：`md` 任意文件、`hear` 一段音、`shot tests\sample.html`。`digest` 要 yt-dlp + whisper + 網路；沒有 ollama 就加 `-DryRun` 只出逐字稿。
-
-doctor **不裝**東西。缺件時它會印一行官方來源，那行就是下一步。
-
----
-
 ## 本包有什麼
 
 ```text
 minibrain.cmd      Windows 入口
 minibrain.ps1      六動詞
-README.md          本檔（給人的 AI 的說明）
+AGENTS.md          給 AI 的執行規格（先讀）
+README.md          本檔（給人的封面）
 bin\               可選：把 ffmpeg / whisper-cli / yt-dlp 放這裡
 models\            可選：把 ggml-large-v3-turbo.bin 放這裡
 tests\sample.html  shot 用的靜態頁
@@ -109,6 +90,6 @@ minibrain check  openai/whisper
 ## 這包不是什麼
 
 不是主腦本體，不是 daemon，不是「我們的 whisper／ollama／gh」。  
-對方的 AI 只要會讀本檔、跑 doctor、缺什麼裝什麼，就可以用這六個口。
+人把本包丟給自己的 AI；AI 讀 `AGENTS.md`、跑 doctor、缺什麼裝什麼。
 
 License: MIT. The upstream tools keep their own licenses.
