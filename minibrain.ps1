@@ -2,7 +2,7 @@
 <#
 .SYNOPSIS
   Six verbs around upstream local tools. Not a product. Does not install.
-  Lookup order: PATH, this kit's bin/ and models/, MINIBRAIN_TOOLS, AIWF_ROOT (optional).
+  Lookup order: PATH, this kit's bin/ and models/, MINIBRAIN_TOOLS.
 #>
 [CmdletBinding()]
 param(
@@ -75,12 +75,6 @@ function Get-ExtraRoots {
         & $add (Join-Path $env:MINIBRAIN_TOOLS 'bin')
         & $add (Join-Path $env:MINIBRAIN_TOOLS 'models')
     }
-    if ($env:AIWF_ROOT) {
-        & $add $env:AIWF_ROOT
-        & $add (Join-Path $env:AIWF_ROOT 'tools')
-        & $add (Join-Path $env:AIWF_ROOT 'tools\bin')
-        & $add (Join-Path $env:AIWF_ROOT 'tools\models')
-    }
     return @($list)
 }
 
@@ -101,8 +95,7 @@ function Find-Poppler {
     $direct = Find-InRoots @(
         'pdftoppm.exe',
         'Library\bin\pdftoppm.exe',
-        'poppler\Library\bin\pdftoppm.exe',
-        'poppler\poppler-26.02.0\Library\bin\pdftoppm.exe'
+        'poppler\Library\bin\pdftoppm.exe'
     )
     if ($direct) { return $direct }
     foreach ($root in (Get-ExtraRoots)) {
@@ -216,7 +209,7 @@ if you are an agent: read AGENTS.md first.
 
 optional: -Out <path>  -Lang auto|zh|en  -DryRun (digest: skip local summary)
 outputs: $OutRoot
-lookup: PATH, ./bin, ./models, MINIBRAIN_TOOLS, AIWF_ROOT
+lookup: PATH, ./bin, ./models, MINIBRAIN_TOOLS
 "@ | Write-Host
 }
 
@@ -235,7 +228,7 @@ function Invoke-Doctor {
         @{ name = 'edge';          path = $t.edge }
     )
     Write-Host 'minibrain doctor'
-    Write-Host 'lookup: PATH -> ./bin ./models -> MINIBRAIN_TOOLS -> AIWF_ROOT'
+    Write-Host 'lookup: PATH -> ./bin ./models -> MINIBRAIN_TOOLS'
     Write-Host ('=' * 60)
     $missing = @()
     foreach ($r in $rows) {
@@ -506,7 +499,7 @@ try {
         }
     }
 } catch {
-    Write-Error $_.Exception.Message
+    Write-Host ("minibrain: {0}" -f $_.Exception.Message)
     exit 1
 }
 exit 0
