@@ -1,5 +1,7 @@
 # minibrain-cli
 
+> **現在的定位：** 這個 repo 保留作參考，不再加新功能。要看新版「讓 AI 帶你用起來」的入門路線，請到 [goai-ai-teaches-ai](https://github.com/zaxardery8011-design/goai-ai-teaches-ai)。
+
 六個動詞，接到本機別人的開源工具。不必裝主腦、不附 binary、不代裝、不是產品。
 
 **人：** 把這個 repo 丟給你的 AI，說「讀 `AGENTS.md`，用我聽得懂的方式講，然後我們照做」。  
