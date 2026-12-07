@@ -1,6 +1,8 @@
 # minibrain-cli
 
 > **現在的定位：** 這個 repo 保留作參考，不再加新功能。要看新版「讓 AI 帶你用起來」的入門路線，請到 [goai-ai-teaches-ai](https://github.com/zaxardery8011-design/goai-ai-teaches-ai)。
+>
+> **Current status:** kept for reference; no new features are planned here. For the newer getting-started path where AI walks you through it, see [goai-ai-teaches-ai](https://github.com/zaxardery8011-design/goai-ai-teaches-ai).
 
 六個動詞，接到本機別人的開源工具。不必裝主腦、不附 binary、不代裝、不是產品。
 
