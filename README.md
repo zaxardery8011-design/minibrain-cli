@@ -12,7 +12,7 @@
 ```text
 git clone https://github.com/zaxardery8011-design/minibrain-cli.git
 cd minibrain-cli
-minibrain.cmd doctor
+.\minibrain.cmd doctor
 ```
 
 ---

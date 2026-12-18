@@ -56,7 +56,7 @@
 4. 有網路且 gh 已登入時驗收：`minibrain.cmd check openai/whisper`。失敗就明講 exit 與 stderr，不要改口說成功。
 5. 使用者給了檔或網址，再跑對應動詞。產出預設在 `out\`。跑完用 `Test-Path`／讀檔頭／檔案大小確認，再宣稱完成。
 
-macOS／Linux：沒有 `minibrain.cmd`。不要假裝支援 `shot`（只接 Edge）。其他動詞等價於對 `minibrain.ps1` 的同一套查找；缺 cmd 就據實說，改用 PATH 上的上游命令，或請使用者在 Windows 跑。
+macOS／Linux：沒有 `minibrain.cmd`。不要假裝支援 `shot`（只接 Edge）。`minibrain.ps1` 的路徑查找使用 `ProgramFiles` 與 `LOCALAPPDATA`，是 Windows 路徑；其他系統改用 PATH 上的上游執行檔，或請使用者在 Windows 跑。
 
 ---
 
