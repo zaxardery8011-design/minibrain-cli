@@ -33,7 +33,7 @@ $script:InstallHint = [ordered]@{
     ollama        = 'https://ollama.com/download'
     ollama_api    = 'start ollama (http://127.0.0.1:11434) after installing it'
     gh            = 'https://cli.github.com   then: gh auth login'
-    poppler       = 'https://github.com/osber/poppler-windows/releases  add Library\bin to PATH (needed for PDF)'
+    poppler       = 'https://github.com/oschwartz10612/poppler-windows/releases  add Library\bin to PATH (needed for PDF)'
     edge          = 'install Microsoft Edge (Windows). shot is Edge headless only'
 }
 
