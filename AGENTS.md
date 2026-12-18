@@ -84,7 +84,7 @@ macOS／Linux：沒有 `minibrain.cmd`。不要假裝支援 `shot`（只接 Edge
 | 模型 | https://huggingface.co/ggerganov/whisper.cpp 的 `ggml-large-v3-turbo.bin` → `models\` 或 `WHISPER_MODEL` |
 | ffmpeg | `winget install --id Gyan.FFmpeg -e` 或 https://ffmpeg.org/download.html |
 | yt-dlp | https://github.com/yt-dlp/yt-dlp/releases → PATH 或 `bin\` |
-| poppler | https://github.com/osber/poppler-windows/releases → `Library\bin` 進 PATH |
+| poppler | https://github.com/oschwartz10612/poppler-windows/releases → `Library\bin` 進 PATH |
 | gh | https://cli.github.com → `gh auth login` |
 | ollama | https://ollama.com/download ；摘要要 API `http://127.0.0.1:11434` |
 | Edge | Windows 內建或官網。`shot` 不接 Chrome |

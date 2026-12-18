@@ -45,7 +45,7 @@ out\               預設產出（不進 git）
 | ggml-large-v3-turbo.bin | hear、digest | https://huggingface.co/ggerganov/whisper.cpp | 放到 `models\`，或設 `WHISPER_MODEL` 為檔案完整路徑 |
 | ffmpeg | hear（影片）、digest | https://ffmpeg.org/download.html | `winget install --id Gyan.FFmpeg -e` |
 | yt-dlp | digest | https://github.com/yt-dlp/yt-dlp/releases | exe 放到 PATH 或 `bin\` |
-| poppler（pdftoppm） | md 轉 PDF 時 | https://github.com/osber/poppler-windows/releases | 把 `Library\bin` 加進 PATH |
+| poppler（pdftoppm） | md 轉 PDF 時 | https://github.com/oschwartz10612/poppler-windows/releases | 把 `Library\bin` 加進 PATH |
 | gh | check | https://cli.github.com | 裝完跑 `gh auth login` |
 | ollama | digest 的摘要（可選） | https://ollama.com/download | 要 `http://127.0.0.1:11434` 有在聽；模型名可用 `OLLAMA_MODEL` |
 | Microsoft Edge | shot | Windows 內建或官網 | 只接 Edge headless，不接 Chrome |
